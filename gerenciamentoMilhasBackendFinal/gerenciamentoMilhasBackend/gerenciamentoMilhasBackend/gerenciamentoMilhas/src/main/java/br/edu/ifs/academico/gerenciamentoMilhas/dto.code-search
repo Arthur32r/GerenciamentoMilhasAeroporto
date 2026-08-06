@@ -1,0 +1,13 @@
+# Query: dto
+# Including: ./gerenciamentoMilhas/src/main/java/br/edu/ifs/academico/gerenciamentoMilhas/controller/dto
+# ContextLines: 1
+
+2 resultados - 2 arquivos
+
+gerenciamentoMilhas\src\main\java\br\edu\ifs\academico\gerenciamentoMilhas\controller\dto\LoginRequest.java:
+  1: package br.edu.ifs.academico.gerenciamentoMilhas.dto;
+  2  
+
+gerenciamentoMilhas\src\main\java\br\edu\ifs\academico\gerenciamentoMilhas\controller\dto\LoginResponse.java:
+  1: package br.edu.ifs.academico.gerenciamentoMilhas.dto;
+  2  
